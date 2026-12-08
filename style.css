@@ -36,10 +36,17 @@ h1 {
   float: right;
 }
 
+#fixedPosition {
+  position: fixed;
+  bottom: 0px;
+  left: 0px
+}
+
+
 .whitebox {
-  border: solid black 1px;
-  padding: 8px;
   background-color: white;
-  width: 80px;
-  height: 36px;
+  border: 2px black solid;
+  padding: 8px;
+  width: 220px;
+  height: 35px;
 }
