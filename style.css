@@ -19,4 +19,17 @@ h1 {
   color: #ffffff;
 }
 
+.clearfix {
+    overflow: auto;
+}
+
+.catburrito{
+    float: right;
+}
+
+#withmargin {
+  margin: 20px;
+  float: right;
+}
+
 
