@@ -1,0 +1,22 @@
+body.colorPageOne {
+  background-color: #e61d7e;
+}
+.colorPageTwo {
+  background-color: #008080;
+}
+
+body.colorPageThree {
+   animation: colorShift 5s infinite alternate;              /* Gives the container height */
+}
+@keyframes colorShift {
+  0%   { background-color: #ff40e4; }
+  50%  { background-color: #97fe01; }
+  100% { background-color: #14b8c4; }
+}
+
+h1 {
+  font-size: 30px;
+  color: #ffffff;
+}
+
+
